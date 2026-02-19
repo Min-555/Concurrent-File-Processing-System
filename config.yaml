@@ -1,0 +1,10 @@
+paths:
+  input_dir: "./data/input"
+  output_dir: "./data/output"
+  log_dir: "./logs"
+
+# Processor config
+settings:
+  max_workers: 4          
+  file_extension: ".txt" 
+  log_level: "INFO"
